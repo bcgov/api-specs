@@ -2349,7 +2349,7 @@
           {
             "name": "pids",
             "in": "path",
-            "description": "A nine digit number that uniquely identifies a parcel recorded in the British Columbia land title register.",
+            "description": "A nine digit number that uniquely identifies a parcel recorded in the British Columbia land title register. Multiple PIDs can be provided in a comma-separated list.",
             "required": true,
             "schema": {
               "type": "string"
@@ -2378,7 +2378,7 @@
         ],
         "responses": {
           "200": {
-            "description": "All addresses associated with a parcel identifier(s)"
+            "description": "All addresses associated with the provided parcel identifier(s)"
           }
         }
       }
