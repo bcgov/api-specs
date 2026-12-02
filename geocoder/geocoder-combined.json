@@ -2340,14 +2340,14 @@
     },
     "/parcels/addresses.{outputFormat}": {
       "get": {
-        "summary": "Get the addresses associated with one or more parcel identifiers (PIDs)",
+        "summary": "Get the address(es) associated with one or more parcel identifiers (PIDs)",
         "description": "Represents an address(es) associated with one or more parcel identifiers (PIDs)",
         "tags": [
           "parcels"
         ],
         "parameters": [
           {
-            "name": "PID",
+            "name": "pids",
             "in": "path",
             "description": "A nine digit number that uniquely identifies a parcel recorded in the British Columbia land title register.",
             "required": true,
