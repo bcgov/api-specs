@@ -2340,7 +2340,7 @@
     },
     "/parcels/addresses.{outputFormat}": {
       "get": {
-        "summary": "Get the address(es) associated with one or more parcel identifiers (PIDs)",
+        "summary": "Get the addresses associated with one or more parcel identifiers",
         "description": "Represents an address(es) associated with one or more parcel identifiers (PIDs)",
         "tags": [
           "parcels"
