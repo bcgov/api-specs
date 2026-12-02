@@ -2338,6 +2338,51 @@
         }
       }
     },
+    "/parcels/addresses.{outputFormat}": {
+      "get": {
+        "summary": "Get the addresses associated with one or more parcel IDs (PIDs)",
+        "description": "Represents all addresses associated with a parcel identifier(s)",
+        "tags": [
+          "parcels"
+        ],
+        "parameters": [
+          {
+            "name": "PID",
+            "in": "path",
+            "description": "A single or comma separated list of parcel identifiers.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "outputFormat",
+            "in": "path",
+            "description": "Results format. See <a href=https://github.com/bcgov/ols-geocoder/blob/gh-pages/glossary.md#outputFormat target=\"_blank\">outputFormat</a>. \n\nNote: GeoJSON and KML formats only support EPSG:4326 (outputSRS=4326)",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "geojson",
+                "xhtml",
+                "kml",
+                "gml",
+                "csv",
+                "shpz"
+              ],
+              "default": "json"
+            },
+            "example": "json"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "All addresses associated with a parcel identifier(s)"
+          }
+        }
+      }
+    },
     "/status.json": {
       "get": {
         "summary": "Get a data summary and list of any startup warnings or errors",
